@@ -1,0 +1,9 @@
+com\ecommerce\inventory\InventoryServiceApplication.class
+com\ecommerce\inventory\consumer\InventoryConsumer.class
+com\ecommerce\inventory\event\OrderPlacedEvent.class
+com\ecommerce\inventory\controller\InventoryController.class
+com\ecommerce\inventory\dto\InventoryRequest.class
+com\ecommerce\inventory\dto\InventoryResponse.class
+com\ecommerce\inventory\repository\InventoryRepository.class
+com\ecommerce\inventory\service\InventoryService.class
+com\ecommerce\inventory\model\Inventory.class

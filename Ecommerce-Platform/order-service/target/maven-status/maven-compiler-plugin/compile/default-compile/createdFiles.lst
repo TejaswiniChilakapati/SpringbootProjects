@@ -1,0 +1,11 @@
+com\ecommerce\order\config\KafkaConfig.class
+com\ecommerce\order\dto\OrderLineItemDto.class
+com\ecommerce\order\model\OrderLineItem.class
+com\ecommerce\order\service\OrderService.class
+com\ecommerce\order\dto\OrderRequest.class
+com\ecommerce\order\OrderServiceApplication.class
+com\ecommerce\order\controller\OrderController.class
+com\ecommerce\order\dto\InventoryResponse.class
+com\ecommerce\order\event\OrderPlacedEvent.class
+com\ecommerce\order\model\Order.class
+com\ecommerce\order\repository\OrderRepository.class

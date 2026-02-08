@@ -1,0 +1,11 @@
+D:\VS_Code_dev\Ecommerce-Platform\order-service\src\main\java\com\ecommerce\order\config\KafkaConfig.java
+D:\VS_Code_dev\Ecommerce-Platform\order-service\src\main\java\com\ecommerce\order\dto\InventoryResponse.java
+D:\VS_Code_dev\Ecommerce-Platform\order-service\src\main\java\com\ecommerce\order\event\OrderPlacedEvent.java
+D:\VS_Code_dev\Ecommerce-Platform\order-service\src\main\java\com\ecommerce\order\controller\OrderController.java
+D:\VS_Code_dev\Ecommerce-Platform\order-service\src\main\java\com\ecommerce\order\model\Order.java
+D:\VS_Code_dev\Ecommerce-Platform\order-service\src\main\java\com\ecommerce\order\model\OrderLineItem.java
+D:\VS_Code_dev\Ecommerce-Platform\order-service\src\main\java\com\ecommerce\order\OrderServiceApplication.java
+D:\VS_Code_dev\Ecommerce-Platform\order-service\src\main\java\com\ecommerce\order\repository\OrderRepository.java
+D:\VS_Code_dev\Ecommerce-Platform\order-service\src\main\java\com\ecommerce\order\dto\OrderLineItemDto.java
+D:\VS_Code_dev\Ecommerce-Platform\order-service\src\main\java\com\ecommerce\order\dto\OrderRequest.java
+D:\VS_Code_dev\Ecommerce-Platform\order-service\src\main\java\com\ecommerce\order\service\OrderService.java

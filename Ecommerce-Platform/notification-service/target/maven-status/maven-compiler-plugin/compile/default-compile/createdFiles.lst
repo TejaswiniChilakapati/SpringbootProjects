@@ -1,0 +1,3 @@
+com\ecommerce\notification\NotificationServiceApplication.class
+com\ecommerce\notification\consumer\NotificationConsumer.class
+com\ecommerce\notification\event\OrderPlacedEvent.class
