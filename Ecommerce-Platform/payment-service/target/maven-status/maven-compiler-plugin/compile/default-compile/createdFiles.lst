@@ -1,0 +1,5 @@
+com\ecommerce\payment\PaymentServiceApplication.class
+com\ecommerce\payment\service\PaymentService.class
+com\ecommerce\payment\consumer\PaymentConsumer.class
+com\ecommerce\payment\event\PaymentEvent.class
+com\ecommerce\payment\event\OrderPlacedEvent.class

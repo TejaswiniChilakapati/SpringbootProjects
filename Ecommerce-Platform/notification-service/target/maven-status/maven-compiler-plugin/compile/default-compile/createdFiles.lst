@@ -1,0 +1,5 @@
+com\ecommerce\notification\event\OrderStatusEvent.class
+com\ecommerce\notification\enums\OrderStatus.class
+com\ecommerce\notification\NotificationServiceApplication.class
+com\ecommerce\notification\consumer\NotificationConsumer.class
+com\ecommerce\notification\event\OrderPlacedEvent.class

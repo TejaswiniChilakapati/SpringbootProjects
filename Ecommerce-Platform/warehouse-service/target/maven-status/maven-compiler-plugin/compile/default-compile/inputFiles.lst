@@ -1,0 +1,5 @@
+D:\VS_Code_dev\Ecommerce-Platform\warehouse-service\src\main\java\com\ecommerce\warehouse\enums\OrderStatus.java
+D:\VS_Code_dev\Ecommerce-Platform\warehouse-service\src\main\java\com\ecommerce\warehouse\event\OrderStatusEvent.java
+D:\VS_Code_dev\Ecommerce-Platform\warehouse-service\src\main\java\com\ecommerce\warehouse\WarehouseServiceApplication.java
+D:\VS_Code_dev\Ecommerce-Platform\warehouse-service\src\main\java\com\ecommerce\warehouse\config\KafkaConfig.java
+D:\VS_Code_dev\Ecommerce-Platform\warehouse-service\src\main\java\com\ecommerce\warehouse\WarehouseService.java

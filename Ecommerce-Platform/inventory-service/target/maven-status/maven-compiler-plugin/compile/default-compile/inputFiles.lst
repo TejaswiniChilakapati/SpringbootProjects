@@ -1,0 +1,10 @@
+D:\VS_Code_dev\Ecommerce-Platform\inventory-service\src\main\java\com\ecommerce\inventory\InventoryServiceApplication.java
+D:\VS_Code_dev\Ecommerce-Platform\inventory-service\src\main\java\com\ecommerce\inventory\controller\InventoryController.java
+D:\VS_Code_dev\Ecommerce-Platform\inventory-service\src\main\java\com\ecommerce\inventory\consumer\InventoryConsumer.java
+D:\VS_Code_dev\Ecommerce-Platform\inventory-service\src\main\java\com\ecommerce\inventory\event\OrderPlacedEvent.java
+D:\VS_Code_dev\Ecommerce-Platform\inventory-service\src\main\java\com\ecommerce\inventory\dto\InventoryRequest.java
+D:\VS_Code_dev\Ecommerce-Platform\inventory-service\src\main\java\com\ecommerce\inventory\dto\InventoryResponse.java
+D:\VS_Code_dev\Ecommerce-Platform\inventory-service\src\main\java\com\ecommerce\inventory\model\Inventory.java
+D:\VS_Code_dev\Ecommerce-Platform\inventory-service\src\main\java\com\ecommerce\inventory\service\InventoryService.java
+D:\VS_Code_dev\Ecommerce-Platform\inventory-service\src\main\java\com\ecommerce\inventory\event\InventoryReservationEvent.java
+D:\VS_Code_dev\Ecommerce-Platform\inventory-service\src\main\java\com\ecommerce\inventory\repository\InventoryRepository.java
